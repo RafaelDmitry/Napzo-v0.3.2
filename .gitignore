@@ -1,0 +1,25 @@
+# Configuration and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+credentials*.json
+*service-account*.json
+*firebase-adminsdk*.json
+
+# Local storage and outputs
+*.sqlite*
+*.db
+*.log
+*.zip
+*.bak
+node_modules/
+dist/
+.cache/
+coverage/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

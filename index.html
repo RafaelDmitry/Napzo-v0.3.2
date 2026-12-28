@@ -1,0 +1,453 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#fcf8ee" />
+    <meta
+      name="description"
+      content="Set a location alarm for your next stop with Napzo. Rest easy. Arrive awake."
+    />
+    <title>Napzo · Rest easy. Arrive awake.</title>
+    <link rel="icon" href="assets/zozo.svg" />
+    <link rel="stylesheet" href="vendor/leaflet/leaflet.css" />
+    <link rel="stylesheet" href="css/style.css?v=rail1" />
+    <link rel="stylesheet" href="css/dashboard.css?v=rail1" />
+    <link rel="stylesheet" href="css/responsive.css?v=rail1" />
+  </head>
+  <body>
+    <header>
+      <div class="mast">
+        <a class="brand" href="#" aria-label="Napzo">
+          <img src="assets/zozo.svg" width="51" height="46" alt="" />
+          Napzo
+        </a>
+        <div class="tools">
+          <button data-act="guide" class="guideBtn">
+            <i data-i="book"></i>
+            <span data-idn="Cara pakai">Guide</span>
+          </button>
+          <span class="split"></span>
+          <button id="lang">
+            <i data-i="globe"></i>
+            <span>EN</span>
+          </button>
+          <button id="theme"></button>
+          <button data-act="login" class="sign">
+            <i data-i="user"></i>
+            <span data-idn="Masuk">Sign in</span>
+          </button>
+          <button id="prefs" data-act="settings" aria-label="Settings">
+            <i data-i="settings"></i>
+            <span data-idn="Setelan">Settings</span>
+          </button>
+          <button id="openMenu" aria-controls="drawer" aria-label="Menu"><i data-i="menu"></i></button>
+        </div>
+      </div>
+    </header>
+    <section id="landing">
+      <main class="hub">
+        <div class="hero">
+          <div class="heroText">
+            <div class="eyebrow">
+              <svg
+                aria-hidden="true"
+                viewBox="0 0 68 29"
+                width="60"
+                height="27"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2.2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="m1 13 10 0m-5 5h5M4 8h7M11 26h56" />
+                <path d="M16 3h25q9 0 15 7l7 7q3 5-4 5H16Z" fill="#ff7936" />
+                <path d="m16 17 46 0M43 8h10l6 6H45Z" fill="#fffaee" />
+                <path d="M22 9h4v3h-4zm10 0h4v3h-4Z" fill="currentColor" />
+              </svg>
+              <span data-idn="Alarm berbasis lokasi">Location alarm</span>
+            </div>
+            <h1>
+              Rest easy.
+              <br />
+              Arrive
+              <span class="under">
+                awake<svg aria-hidden="true" viewBox="0 0 290 24" preserveAspectRatio="none">
+                  <path
+                    fill="currentColor"
+                    d="M4 17Q89 -5 219 4Q290 10 288 16Q285 20 262 17Q123 8 14 23Q0 24 4 17Z"
+                  />
+                </svg></span><span class="period">.</span>
+            </h1>
+            <p
+              class="pitch"
+              data-idn="Tandai tujuanmu, lalu tidur sejenak. Napzo akan membangunkanmu saat sudah dekat."
+            >
+              Pin your stop and take a nap. Napzo wakes you up when you’re close to your destination.
+            </p>
+            <div class="actions">
+              <a class="primary" href="#app" id="openApp">
+                Open in Browser
+                <i data-i="arrow"></i>
+              </a>
+              <button class="soft" data-act="download">
+                <i data-i="download"></i>
+                <span data-idn="Unduh aplikasi">Download App</span>
+              </button>
+            </div>
+          </div>
+          <figure class="art">
+            <img src="assets/ride.webp" alt="Zozo" width="1254" height="1254" fetchpriority="high" />
+          </figure>
+        </div>
+        <div class="ticket">
+          <button data-step="1" class="station">
+            <svg aria-hidden="true" viewBox="0 0 64 64">
+              <g stroke-linecap="round" stroke-linejoin="round" stroke="#141b35" stroke-width="2.5">
+                <path d="m6 47 12-12 13 3 15-5 12 14-16 7-13-3-17 6Z" fill="#ffefcf" />
+                <path d="m19 37-6 15m17-8-1 6m16-15-3 18" stroke-width="1.5" />
+                <path d="M15 21C15 1 46 0 46 21c0 11-15 24-15 24S15 32 15 21Z" fill="#ff783b" />
+                <circle cx="30.5" cy="21" r="6.3" fill="#fff5d8" />
+              </g>
+            </svg>
+            <span>
+              <strong data-idn="Pilih tujuan">Pin your stop</strong>
+              <small data-idn="Cari atau ketuk peta">Search or tap the map</small>
+            </span>
+          </button>
+          <svg class="path" aria-hidden="true" viewBox="0 0 78 22">
+            <path d="M1 16Q40 -7 73 14" stroke-dasharray="4 5" />
+            <path d="M70 6l5 9-10 1" />
+          </svg>
+          <button data-step="2" class="station">
+            <svg aria-hidden="true" viewBox="0 0 64 64">
+              <g stroke="#141b35" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round">
+                <circle cx="32" cy="32" r="25" fill="#d7c6ef" stroke-dasharray="6 5" />
+                <circle cx="32" cy="32" r="15" fill="#f9f4ff" />
+                <path fill="none" d="m32 32 20-20m-8 0h8v8" />
+                <circle cx="32" cy="32" r="5" fill="#ff783b" />
+              </g>
+            </svg>
+            <span>
+              <strong data-idn="Atur radius">Set a radius</strong>
+              <small data-idn="Dari 100 m hingga 5 km">From 100 m to 5 km</small>
+            </span>
+          </button>
+          <svg class="path path2" aria-hidden="true" viewBox="0 0 78 22">
+            <path d="M1 16Q40 -7 73 14" stroke-dasharray="4 5" />
+            <path d="M70 6l5 9-10 1" />
+          </svg>
+          <button data-step="3" class="station">
+            <svg aria-hidden="true" viewBox="0 0 64 64">
+              <g
+                stroke="#141b35"
+                stroke-width="2.6"
+                stroke-linejoin="round"
+                stroke-linecap="round"
+                fill="#ffb640"
+                transform="rotate(13 32 32)"
+              >
+                <circle cx="32" cy="11" r="4" />
+                <circle cx="32" cy="47" r="7" fill="#ff7638" />
+                <path d="M16 29a16 16 0 0 1 32 0q0 10 5 13 5 6-3 6H14q-8 0-3-6 5-3 5-13Z" />
+                <path d="M13 41h38M11 15q-4 4-5 11m47-11q4 4 5 11" fill="none" />
+                <path d="M23 29q0-6 6-8" fill="none" stroke="#ffffdf" stroke-width="3.5" />
+              </g>
+            </svg>
+            <span>
+              <strong data-idn="Alarm berbunyi">Wake up nearby</strong>
+              <small data-idn="Suara, getar, atau keduanya">Sound, vibration or both</small>
+            </span>
+          </button>
+          <button class="stub" id="quickDemo">
+            <span class="play"><i data-i="play"></i></span>
+            <span data-idn="Coba demo">Try demo</span>
+          </button>
+        </div>
+      </main>
+      <footer>
+        <div class="feedback">
+          <button data-act="feedback">
+            <i data-i="chat"></i>
+            <span data-idn="Masukan">Feedback</span>
+          </button>
+          <button data-act="donate">
+            <i data-i="heart"></i>
+            <span data-idn="Dukung kami">Support us</span>
+          </button>
+        </div>
+        <div class="legal">
+          <button data-act="github">GitHub</button>
+          <button data-act="linkedin">LinkedIn</button>
+          <button data-act="privacy" data-idn="Privasi">Privacy</button>
+          <button data-act="terms" data-idn="Ketentuan">Terms</button>
+        </div>
+        <small>
+          © 2026 Napzo
+          <b>·</b>
+          v0.3
+        </small>
+      </footer>
+    </section>
+    <section id="dashboard" hidden>
+      <dialog id="drawer" aria-label="Menu">
+        <button class="close"><i data-i="x"></i></button>
+        <h2>Napzo</h2>
+        <nav>
+          <button id="home" aria-current="page">
+            <i data-i="home"></i>
+            <span data-idn="Beranda">Home</span>
+          </button>
+          <button data-act="saved">
+            <i data-i="save"></i>
+            <span data-idn="Simpan">Saved</span>
+          </button>
+          <button data-act="activity">
+            <i data-i="chart"></i>
+            <span data-idn="Aktivitas">Activity</span>
+          </button>
+          <button data-act="explore">
+            <i data-i="compass"></i>
+            <span data-idn="Jelajah">Explore</span>
+          </button>
+          <button data-act="profile">
+            <i data-i="user"></i>
+            <span data-idn="Profil">Profile</span>
+          </button>
+          <button data-act="settings">
+            <i data-i="settings"></i>
+            <span data-idn="Setelan">Settings</span>
+          </button>
+          <button data-act="feedback">
+            <i data-i="chat"></i>
+            <span data-idn="Masukan">Feedback</span>
+          </button>
+          <button data-act="donate">
+            <i data-i="heart"></i>
+            <span data-idn="Dukung kami">Support us</span>
+          </button>
+          <button data-act="login">
+            <i data-i="user"></i>
+            <span data-idn="Masuk dengan Google">Sign in with Google</span>
+          </button>
+        </nav>
+      </dialog>
+      <div class="stage">
+        <div id="map"></div>
+        <div class="mapNote">
+          <div>
+            <i data-i="loc"></i>
+            <span id="hint" role="status"></span>
+          </div>
+          <small id="tileNote" hidden></small>
+        </div>
+        <div class="mapTools">
+          <button id="focus" hidden><i data-i="pin"></i></button>
+          <button id="here"><i data-i="loc"></i></button>
+          <button id="plus"><i data-i="plus"></i></button>
+          <button id="minus"><i data-i="minus"></i></button>
+        </div>
+      </div>
+      <aside>
+        <button id="grip" aria-expanded="true"></button>
+        <div class="panel">
+          <section id="setup">
+            <div class="line title">
+              <h2 data-idn="Alarm lokasi">Location alarm</h2>
+              <button id="help" data-act="guide"><i data-i="help"></i></button>
+            </div>
+            <div class="line controlTitle">
+              <label for="query" data-idn="Tujuan">Destination</label>
+              <button id="manual">
+                <i data-i="edit"></i>
+                <span data-idn="Koordinat">Coordinates</span>
+              </button>
+            </div>
+            <div id="searchBox">
+              <form id="searchForm">
+                <input id="query" type="search" maxlength="180" autocomplete="off" required />
+                <button id="search"><i data-i="search"></i></button>
+              </form>
+              <div id="answers" hidden>
+                <div class="line">
+                  <small id="searchStatus" role="status"></small>
+                  <button id="dismiss"><i data-i="x"></i></button>
+                </div>
+                <div id="hits"></div>
+                <small class="source">
+                  Photon · ©
+                  <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">
+                    OpenStreetMap
+                  </a>
+                </small>
+              </div>
+            </div>
+            <div class="line hintRow">
+              <small data-idn="Atau ketuk tempat tujuan di peta">
+                You can also tap a spot on the map
+              </small>
+            </div>
+            <div class="picked">
+              <button id="dest" hidden>
+                <i data-i="pin"></i>
+                <span>
+                  <strong id="place"></strong>
+                  <small id="coords"></small>
+                </span>
+                <i data-i="edit"></i>
+              </button>
+              <button id="unpin"><i data-i="x"></i></button>
+            </div>
+            <div class="line controlTitle radiusLine">
+              <label for="range" data-idn="Radius alarm">Wake-up radius</label>
+              <output id="value" for="range"></output>
+            </div>
+
+            <input id="range" type="range" min="100" max="5000" step="50" value="500" />
+            <div class="line">
+              <small>100 m</small>
+              <small>5 km</small>
+            </div>
+            <div class="presets">
+              <button data-m="250">250 m</button>
+              <button data-m="500">500 m</button>
+              <button data-m="1000">1 km</button>
+              <button data-m="2000">2 km</button>
+              <button data-m="5000">5 km</button>
+            </div>
+            <div class="line sectionTitle controlTitle">
+              <span data-idn="Mode alarm">Alarm mode</span>
+              <button id="test">
+                <i data-i="play"></i>
+                <span data-idn="Tes alarm">Test alarm</span>
+              </button>
+            </div>
+            <div class="segments">
+              <button data-mode="sound" aria-pressed="true">
+                <i data-i="sound"></i>
+                <span data-idn="Suara">Sound</span>
+              </button>
+              <button data-mode="vibe" aria-pressed="false">
+                <i data-i="vibe"></i>
+                <span data-idn="Getar">Vibrate</span>
+              </button>
+              <button data-mode="both" aria-pressed="false">
+                <i data-i="both"></i>
+                <span data-idn="Keduanya">Both</span>
+              </button>
+            </div>
+            <details class="triggerList">
+              <summary>
+                <span data-idn="Pemicu alarm">Alarm trigger</span>
+                <span class="currentTrigger">
+                  Radius
+                  <i data-i="chevron"></i>
+                </span>
+              </summary>
+              <div class="segments triggers">
+                <button class="selected" aria-pressed="true" disabled>
+                  <i data-i="radius"></i>
+                  Radius
+                </button>
+                <button data-act="route">
+                  <i data-i="route"></i>
+                  <span data-idn="Rute">Route</span>
+                  <i data-i="lock"></i>
+                </button>
+                <button data-act="time">
+                  <i data-i="time"></i>
+                  <span data-idn="Waktu">Time</span>
+                  <i data-i="lock"></i>
+                </button>
+              </div>
+            </details>
+            <div class="notice">
+              <i data-i="info"></i>
+              <small data-idn="Biarkan tab terlihat dan layar menyala agar alarm bisa bekerja.">
+                Keep this tab visible and your screen on so the alarm can work.
+              </small>
+            </div>
+          </section>
+          <section id="active" hidden>
+            <div id="badge"></div>
+            <div class="zozo serious"></div>
+            <h2 id="heading" role="status"></h2>
+            <strong id="target"></strong>
+            <div id="distance"></div>
+            <small id="detail"></small>
+            <div class="line specs">
+              <span>
+                <i data-i="radius"></i>
+                <b id="threshold"></b>
+              </span>
+              <span>
+                <i data-i="bell"></i>
+                <b id="kind"></b>
+              </span>
+            </div>
+            <small data-idn="Biarkan tab terlihat dan layar menyala.">
+              Keep this tab visible and your screen on.
+            </small>
+          </section>
+          <div id="msg" role="alert" hidden></div>
+        </div>
+        <div class="stopArea" hidden><button class="wide primary" id="stop"></button></div>
+        <div class="alarmButtons">
+          <button class="primary wide" id="start" disabled>
+            <i data-i="bell"></i>
+            <span data-idn="Aktifkan alarm">Activate alarm</span>
+          </button>
+          <button class="wide soft" id="demo">
+            <i data-i="play"></i>
+            <span data-idn="Simulasi">Simulation</span>
+          </button>
+        </div>
+      </aside>
+      <div id="intro" hidden>
+        <button class="closePrompt" data-act="skip"><i data-i="x"></i></button>
+        <div class="zozo friendly" aria-hidden="true"></div>
+        <div>
+          <strong data-idn="Hai, aku Zozo!">Hi, I’m Zozo!</strong>
+          <p data-idn="Ketuk Cara pakai untuk mulai.">New here? Tap Guide.</p>
+          <button class="primary" data-act="guide">
+            <i data-i="book"></i>
+            <span data-idn="Cara pakai">Guide</span>
+          </button>
+          <button data-act="skip" data-idn="Lewati">Skip</button>
+        </div>
+      </div>
+    </section>
+    <dialog id="edit">
+      <button class="close"><i data-i="x"></i></button>
+      <h2 data-idn="Masukkan koordinat">Enter coordinates</h2>
+      <form id="form">
+        <label for="input" data-idn="Lintang, bujur">Latitude, longitude</label>
+        <input id="input" placeholder="-6.17539, 106.82715" required />
+        <p
+          id="error"
+          role="alert"
+          hidden
+          data-idn="Masukkan lintang −85 s.d. 85 dan bujur −180 s.d. 180, pisahkan dengan koma."
+        >
+          Enter latitude −85 to 85 and longitude −180 to 180, separated by a comma.
+        </p>
+        <button class="primary wide" data-idn="Pasang pin">Drop pin</button>
+      </form>
+    </dialog>
+    <dialog id="modal" aria-labelledby="modalTitle">
+      <button class="close"><i data-i="x"></i></button>
+      <div id="content"></div>
+    </dialog>
+    <div id="toast" role="status" hidden></div>
+    <script src="vendor/leaflet/leaflet.js"></script>
+    <script src="js/config.js?v=rail1"></script>
+    <script src="js/language.js?v=rail1"></script>
+    <script src="js/map.js?v=rail1"></script>
+    <script src="js/location.js?v=rail1"></script>
+    <script src="js/alarm.js?v=rail1"></script>
+    <script src="js/settings.js?v=rail1"></script>
+    <script src="js/onboarding.js?v=rail1"></script>
+    <script src="js/app.js?v=rail1"></script>
+  </body>
+</html>
