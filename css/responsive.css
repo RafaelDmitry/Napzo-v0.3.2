@@ -1,0 +1,741 @@
+@media (max-width: 1170px) {
+  :root {
+    --width: 90%;
+    --bar: 80px;
+  }
+  .hero {
+    grid-template-columns: 54% 46%;
+  }
+  h1 {
+    font-size: 7.06vw;
+  }
+  .ticket {
+    grid-template-columns: 1fr 0.15fr 1fr 0.15fr 1fr 0.55fr;
+    min-height: 110px;
+  }
+  .station {
+    gap: 9px;
+    padding: 16px 11px;
+  }
+  .station:first-child {
+    padding-left: 18px;
+  }
+  .stub {
+    margin-left: 1px;
+    font-size: 14px;
+    gap: 6px;
+  }
+  footer {
+    gap: 23px;
+  }
+  footer small {
+    padding-left: 18px;
+  }
+}
+@media (max-width: 980px) {
+  :root {
+    --width: 92%;
+  }
+  .hero {
+    padding: 36px 0 47px;
+  }
+  h1 {
+    margin-top: 16px;
+  }
+  .pitch {
+    font-size: 17px;
+    max-width: 90%;
+  }
+  .actions {
+    gap: 9px;
+  }
+  .actions > * {
+    padding-inline: 14px;
+    font-size: 14px;
+    min-height: 52px;
+    gap: 7px;
+  }
+  .actions .primary {
+    gap: 10px;
+  }
+  .ticket {
+    grid-template-columns: 1fr 1fr 1fr 0.65fr;
+  }
+  .path {
+    display: none;
+  }
+  .station {
+    flex-direction: column;
+    text-align: center;
+    justify-content: center;
+  }
+  .station small {
+    display: none;
+  }
+  footer {
+    gap: 18px;
+  }
+  footer button,
+  .feedback button {
+    font-size: 13px;
+  }
+  footer > div {
+    gap: 16px;
+  }
+  #dashboard {
+    grid-template-columns: 352px 1fr;
+  }
+  #intro {
+    left: 362px;
+    gap: 4px;
+    padding-left: 6px;
+  }
+  #intro .zozo {
+    width: 78px;
+  }
+}
+@media (max-height: 805px) and (min-width: 761px) {
+  .hero {
+    padding: 26px 0 38px;
+  }
+  .art {
+    width: min(100%, max(390px, 56vh));
+  }
+  :root {
+    --bar: 78px;
+  }
+  .ticket {
+    min-height: 104px;
+  }
+  footer {
+    padding: 26px 0;
+  }
+  body.app {
+    --bar: 64px;
+    --gap: 22px;
+  }
+  .panel {
+    padding-top: 19px;
+  }
+  .title {
+    margin-bottom: 18px;
+  }
+  .sectionTitle,
+  .radiusLine {
+    margin-top: 16px;
+    padding-top: 14px;
+  }
+  .triggerList {
+    margin: 16px 0 12px;
+  }
+  summary {
+    padding-block: 11px;
+  }
+  .segments button {
+    padding-block: 11px;
+  }
+  .alarmButtons,
+  .stopArea {
+    padding-bottom: 16px;
+  }
+}
+@media (max-width: 760px) {
+  :root,
+  body.app {
+    --bar: 66px;
+    --width: 90%;
+    --gap: 18px;
+  }
+  .brand,
+  .app .brand {
+    font-size: 28px;
+    gap: 6px;
+    letter-spacing: -1.55px;
+    padding: 0;
+  }
+  .brand img,
+  .app .brand img {
+    width: 37px;
+    height: auto;
+    margin-top: 0;
+  }
+  .tools {
+    gap: 4px;
+  }
+  .tools button,
+  .sign,
+  #prefs,
+  #theme,
+  #openMenu {
+    min-height: 38px;
+    min-width: 34px;
+    padding: 7px 8px;
+    margin: 0;
+    font-size: 13px;
+    gap: 5px;
+  }
+  .tools .i {
+    width: 18px;
+    height: 18px;
+  }
+  .tools .split,
+  #lang .i,
+  .sign span,
+  #prefs span {
+    display: none;
+  }
+  .sign,
+  #prefs {
+    width: 36px;
+  }
+  #landing {
+    max-height: none;
+  }
+  .hub {
+    display: block;
+  }
+  .hero {
+    display: flex;
+    flex-direction: column;
+    padding: 22px 0 40px;
+    gap: 21px;
+  }
+  .heroText {
+    display: contents;
+  }
+  .art {
+    width: min(66vw, 34svh, 350px);
+    margin: 0 auto;
+    order: -1;
+  }
+  h1 {
+    text-align: center;
+    font-size: clamp(43px, 12.45vw, 74px);
+    margin: 0;
+    position: relative;
+    z-index: 1;
+  }
+  .eyebrow {
+    display: none;
+  }
+  .pitch {
+    margin: 0;
+    text-align: center;
+    font-size: clamp(16px, 3.8vw, 18px);
+    max-width: min(395px, 97%);
+    line-height: 1.43;
+  }
+  .actions {
+    margin-top: 2px;
+    gap: 12px;
+    justify-content: center;
+  }
+  .actions > * {
+    min-height: 51px;
+    font-size: 15px;
+  }
+  .ticket {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    border-radius: 17px;
+    min-height: 0;
+  }
+  .station,
+  .station:first-child {
+    padding: 17px 4px;
+    gap: 8px;
+    justify-content: start;
+    white-space: normal;
+  }
+  .station svg {
+    width: 44px;
+  }
+  .station strong {
+    font-size: 15px;
+    line-height: 1.15;
+  }
+  .stub {
+    grid-column: 1/-1;
+    border: 0;
+    border-top: 1.6px dashed var(--stroke);
+    gap: 9px;
+    margin: 0;
+    padding: 12px;
+    font-size: 15px;
+  }
+  .stub:before,
+  .stub:after {
+    width: 14px;
+    height: 14px;
+    top: -10px;
+  }
+  .stub:after {
+    left: auto;
+    right: -10px;
+  }
+  .play {
+    width: 22px;
+    height: 22px;
+  }
+  .play .i {
+    width: 12px;
+  }
+  footer {
+    padding: 26px 0;
+    flex-direction: column;
+    gap: 13px;
+  }
+  .legal {
+    margin: 0;
+  }
+  footer small {
+    padding-left: 0;
+    border: 0;
+  }
+  footer > div {
+    gap: 21px;
+  }
+  .feedback button {
+    font-size: 15px;
+  }
+  .app .mast {
+    padding: 0 13px;
+  }
+  #dashboard {
+    grid-template-columns: 100%;
+    grid-template-rows: minmax(0, 1fr) auto;
+    grid-template-areas: "map" "panel";
+    --sheet: min(59dvh, 555px);
+  }
+  aside {
+    border-radius: 22px 22px 0 0;
+    margin-top: -18px;
+    position: relative;
+    height: var(--sheet);
+    border: 0;
+    border-top: 1px solid var(--stroke);
+    box-shadow: 0 -3px 12px #1b264010;
+  }
+  #grip {
+    display: flex;
+    flex: none;
+    width: 100%;
+    padding: 9px;
+    touch-action: none;
+  }
+  #grip:after {
+    content: "";
+    width: 44px;
+    height: 4px;
+    background: var(--muted);
+    opacity: 0.53;
+    border-radius: 5px;
+  }
+  .panel {
+    padding: 0 18px 14px;
+    scrollbar-color: var(--line) transparent;
+  }
+  .collapsed aside {
+    height: calc(69px + env(safe-area-inset-bottom));
+  }
+  .collapsed .panel {
+    overflow: hidden;
+  }
+  .collapsed .panel #setup > :not(.title),
+  .collapsed .panel #active > :not(#badge),
+  .collapsed .alarmButtons,
+  .collapsed .stopArea {
+    display: none;
+  }
+  #dashboard.tall aside {
+    height: min(76dvh, 720px);
+  }
+  .mapNote {
+    left: 10px;
+    top: 10px;
+    gap: 5px;
+    max-width: calc(100% - 68px);
+  }
+  .mapNote > * {
+    font-size: 11px;
+    padding: 8px 10px;
+  }
+  .mapNote .i {
+    width: 15px;
+    height: 15px;
+  }
+  .mapTools {
+    right: 10px;
+    top: 10px;
+    bottom: auto;
+    gap: 5px;
+  }
+  .mapTools button {
+    padding: 9px;
+    border-radius: 11px;
+  }
+  .mapTools .i {
+    width: 18px;
+    height: 18px;
+  }
+  #map .leaflet-control-attribution {
+    margin-bottom: 18px;
+    font-size: 10px;
+  }
+  #intro {
+    left: 10px;
+    right: auto;
+    top: auto;
+    bottom: calc(var(--sheet) + 22px);
+    max-width: calc(100vw - 70px);
+    padding: 10px 17px 10px 6px;
+    border-radius: 16px;
+    gap: 6px;
+  }
+  #intro strong {
+    font-size: 18px;
+  }
+  #intro .zozo {
+    width: 71px;
+  }
+  #intro p {
+    font-size: 12px;
+    margin: 2px 0 7px;
+  }
+  #intro button {
+    padding: 6px 8px;
+    font-size: 12px;
+    gap: 5px;
+  }
+  #intro .closePrompt {
+    display: none;
+  }
+  .title {
+    margin: 0 0 10px;
+  }
+  h2 {
+    font-size: 24px;
+    letter-spacing: -0.85px;
+  }
+  #answers {
+    position: static;
+    margin-top: 5px;
+  }
+  #hits {
+    max-height: max(150px, calc(var(--sheet) - 280px));
+  }
+  .hintRow {
+    margin: 6px 0 8px;
+  }
+  .controlTitle {
+    margin-bottom: 7px;
+    font-size: 15px;
+  }
+  .sectionTitle,
+  .radiusLine {
+    padding-top: 12px;
+    margin-top: 13px;
+  }
+  #value {
+    font-size: 21px;
+  }
+  #range {
+    margin: 9px 0 10px;
+  }
+  .presets {
+    gap: 6px;
+    margin-top: 9px;
+  }
+  .presets button {
+    font-size: 12px;
+    padding-block: 8px;
+  }
+  .segments button {
+    padding: 10px 0;
+  }
+  .triggerList {
+    margin: 16px 0;
+  }
+  .alarmButtons,
+  .stopArea {
+    padding: 10px 14px calc(13px + env(safe-area-inset-bottom));
+    border-top: 1px solid var(--line);
+  }
+  .alarmButtons button,
+  .stopArea button {
+    min-height: 45px;
+    margin: 0;
+    font-size: 14px;
+    gap: 7px;
+    padding-block: 10px;
+  }
+  #active .zozo {
+    width: clamp(70px, 12dvh, 125px);
+    margin: 8px auto 4px;
+  }
+  #distance {
+    margin-top: 8px;
+    font-size: 36px;
+  }
+  #target {
+    margin: 4px auto;
+  }
+  .specs {
+    margin: 9px auto;
+    padding: 9px 12px;
+  }
+  #active small {
+    font-size: 12px;
+  }
+  .ringing .specs,
+  .ringing > small:last-of-type {
+    display: none;
+  }
+  .tall .mapTools {
+    display: flex;
+    flex-direction: row-reverse;
+    right: 6px;
+    top: 6px;
+  }
+  .tall .mapNote {
+    display: none;
+  }
+}
+@media (max-width: 480px) {
+  :root {
+    --width: 91%;
+  }
+  .hero {
+    padding: 15px 0 32px;
+    gap: 20px;
+  }
+  .actions {
+    gap: 8px;
+    width: 100%;
+  }
+  .actions > * {
+    padding: 10px 7px;
+    font-size: clamp(12px, 3.6vw, 16px);
+    gap: 6px;
+    min-height: 50px;
+    flex: 1;
+    border-radius: 12px;
+  }
+  .actions .primary {
+    gap: 7px;
+    flex: 1.1;
+  }
+  .actions .primary .i,
+  .actions .i {
+    width: 17px;
+    height: 17px;
+  }
+  .tools .guideBtn .i {
+    display: none;
+  }
+  .tools {
+    gap: 2px;
+  }
+  .station strong {
+    font-size: 14px;
+  }
+  dialog {
+    padding: 24px;
+  }
+}
+@media (max-width: 370px) {
+  .brand,
+  .app .brand {
+    font-size: 24px;
+    gap: 4px;
+  }
+  .brand img,
+  .app .brand img {
+    width: 30px;
+  }
+  .tools button,
+  #theme,
+  #prefs,
+  #openMenu {
+    padding: 6px;
+    min-width: 29px;
+    font-size: 12px;
+  }
+  .app .mast {
+    padding: 0 8px;
+  }
+  .app .tools .guideBtn span {
+    display: none;
+  }
+  .app .tools .guideBtn .i {
+    display: block;
+  }
+  .panel {
+    padding-inline: 14px;
+  }
+  .alarmButtons button {
+    font-size: 12px;
+  }
+  .station strong {
+    font-size: 13px;
+  }
+  #intro .zozo {
+    width: 60px;
+  }
+}
+@media (max-height: 660px) and (max-width: 760px) {
+  #dashboard:has(#intro:not([hidden])) #tileNote {
+    display: none;
+  }
+  .mapTools {
+    display: flex;
+    flex-direction: row-reverse;
+    bottom: 24px;
+    top: auto;
+  }
+  #intro {
+    bottom: calc(var(--sheet) + 54px);
+  }
+  #active .zozo {
+    float: left;
+    width: 66px;
+    margin: 0 5px;
+  }
+}
+@media (min-width: 540px) and (max-height: 540px) and (max-width: 760px) {
+  body.app {
+    --bar: 48px;
+  }
+  #dashboard {
+    grid-template-columns: minmax(280px, 47%) 1fr;
+    grid-template-rows: minmax(0, 1fr);
+    grid-template-areas: "panel map";
+  }
+  #grip {
+    display: none;
+  }
+  aside,
+  .collapsed aside,
+  #dashboard.tall aside {
+    margin: 0;
+    border: 0;
+    height: 100%;
+    border-radius: 0;
+  }
+  .panel {
+    padding: 10px;
+  }
+  .title {
+    margin-bottom: 5px;
+  }
+  .alarmButtons {
+    padding: 7px 9px;
+  }
+  .alarmButtons button {
+    font-size: 12px;
+  }
+  .mapTools {
+    bottom: 19px;
+    right: 7px;
+  }
+  .mapNote {
+    max-width: 95%;
+  }
+  #intro {
+    top: auto;
+    right: 9px;
+    left: auto;
+    bottom: 75px;
+    max-width: calc(50% - 9px);
+  }
+  #intro .zozo {
+    width: 56px;
+  }
+  #map .leaflet-control-attribution {
+    margin: 0;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *:before,
+  *:after {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+.still *,
+.still *:before,
+.still *:after {
+  animation: none !important;
+  transition: none !important;
+}
+@media (max-width: 760px) {
+  .segments:not(.triggers) button {
+    flex-direction: row;
+    font-size: 13px;
+    gap: 5px;
+  }
+  .segments:not(.triggers) .i {
+    width: 17px;
+  }
+  .sectionTitle,
+  .radiusLine {
+    padding-top: 10px;
+    margin-top: 11px;
+  }
+  .title {
+    margin-bottom: 6px;
+  }
+  #search {
+    padding: 8px;
+  }
+  .hintRow {
+    margin: 4px 0 8px;
+  }
+  .triggerList {
+    margin-top: 12px;
+  }
+  #intro .zozo {
+    width: 61px;
+  }
+  #intro {
+    padding-block: 8px;
+  }
+}
+@media (max-width: 365px) {
+  .segments:not(.triggers) button {
+    font-size: 12px;
+  }
+  .presets {
+    gap: 4px;
+  }
+}
+@media (max-width: 760px) and (max-height: 715px) {
+  #intro {
+    top: 54px;
+    bottom: auto;
+  }
+  .mapTools {
+    flex-direction: column;
+    display: flex;
+    top: 9px;
+    bottom: auto;
+  }
+  .mapNote {
+    max-width: calc(100% - 66px);
+  }
+  #dashboard:has(#intro:not([hidden])) #tileNote {
+    display: none;
+  }
+}
+@media (min-width: 540px) and (max-width: 760px) and (max-height: 540px) {
+  #intro {
+    top: auto;
+    bottom: 75px;
+  }
+  .mapTools {
+    display: flex;
+    flex-direction: row;
+    bottom: 20px;
+    top: auto;
+  }
+}
